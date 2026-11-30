@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Verify Your Email Address – SafeSpace</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                font-family: Poppins, Arial, sans-serif;
+                background: linear-gradient(to bottom right, #f0fdf4, #d1fae5, #ccfbf1);
+            }
+
+            .email-wrap {
+                width: 100%;
+                padding: 28px 12px;
+                box-sizing: border-box;
+            }
+
+            .card {
+                max-width: 520px;
+                margin: 0 auto;
+                background: #fff;
+                border-radius: 14px;
+                padding: 28px;
+                border: 1px solid #bbf7d0;
+                box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+
+            .logo {
+                display: block;
+                margin: 0 auto 12px;
+                width: 72px;
+                height: auto;
+            }
+
+            h1 {
+                font-size: 20px;
+                margin: 0 0 10px;
+                background: linear-gradient(to right, #16a34a, #059669);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                font-weight: 700;
+                text-align: center;
+            }
+
+            p {
+                color: #374151;
+                line-height: 1.6;
+                margin: 8px 0;
+                text-align: left;
+            }
+
+            .cta {
+                display: block;
+                text-align: center;
+                margin: 22px 0;
+            }
+
+            .btn {
+                display: inline-block;
+                background: linear-gradient(to right, #22c55e, #10b981);
+                color: #fff !important;
+                padding: 12px 18px;
+                border-radius: 12px;
+                text-decoration: none;
+                font-weight: 700;
+                transition: all 0.2s;
+            }
+
+            .btn:hover {
+                background: linear-gradient(to right, #16a34a, #059669);
+            }
+
+            .footer {
+                text-align: center;
+                color: #6B7280;
+                font-size: 13px;
+                margin-top: 18px;
+            }
+        </style>
+    </head>
+
+    <body style="margin:0;padding:0;background:linear-gradient(to bottom right, #f0fdf4, #d1fae5, #ccfbf1);">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+            style="background:linear-gradient(to bottom right, #f0fdf4, #d1fae5, #ccfbf1);width:100%;">
+            <tr>
+                <td align="center" style="padding:28px 12px;">
+                    <table role="presentation" width="520" cellpadding="0" cellspacing="0"
+                        style="max-width:520px;width:100%;background:#ffffff;border-radius:14px;padding:28px;border:1px solid #bbf7d0;box-shadow:0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04);">
+                        <tr>
+                            <td style="padding:0 12px;">
+                                <h1
+                                    style="font-size:20px;margin:0 0 10px;background:linear-gradient(to right, #16a34a, #059669);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-weight:700;text-align:center;">
+                                    Verify your Email Address - SafeSpace</h1>
+                                <p>Hello,</p>
+                                <p>You're receiving this because you used this address to register an account on
+                                    SafeSpace.</p>
+                                <p>To complete your registration and verify your email address, click the button below:
+                                </p>
+                                <div style="text-align:center;margin:22px 0;">
+                                    <a href="{{ activate_url }}"
+                                        style="display:inline-block;background:linear-gradient(to right, #22c55e, #10b981);color:#ffffff;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:700;">Verify
+                                        Email</a>
+                                </div>
+                                <p>If you didn't create an account, no action is required.</p>
+                                <div class="footer">Thank you,<br />The DevDynamos Team</div>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </body>
+
+</html>

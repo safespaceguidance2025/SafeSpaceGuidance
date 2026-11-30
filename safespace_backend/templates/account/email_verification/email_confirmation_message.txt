@@ -1,0 +1,12 @@
+Hello,
+
+You’re receiving this email because you used this address to register an account on SafeSpace.
+
+To complete your registration and verify your email address, please click the link below:
+
+{{ activate_url }}
+
+If you did not create an account, no further action is required.
+
+Thank you,
+The Devdynamos Team

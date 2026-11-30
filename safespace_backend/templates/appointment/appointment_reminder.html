@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Appointment Reminder – SafeSpace</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                font-family: Poppins, Arial, sans-serif;
+                background: linear-gradient(to bottom right, #f0fdf4, #d1fae5, #ccfbf1);
+            }
+
+            h1 {
+                font-size: 20px;
+                margin: 0 0 10px;
+                background: linear-gradient(to right, #16a34a, #059669);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                font-weight: 700;
+                text-align: center;
+            }
+
+            p {
+                color: #374151;
+                line-height: 1.6;
+                margin: 8px 0;
+                text-align: left;
+            }
+
+            .footer {
+                text-align: center;
+                color: #6B7280;
+                font-size: 13px;
+                margin-top: 18px;
+                padding-top: 18px;
+                border-top: 1px solid #e5e7eb;
+            }
+        </style>
+    </head>
+
+    <body style="margin:0;padding:0;background:linear-gradient(to bottom right, #f0fdf4, #d1fae5, #ccfbf1);">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+            style="background:linear-gradient(to bottom right, #f0fdf4, #d1fae5, #ccfbf1);width:100%;">
+            <tr>
+                <td align="center" style="padding:28px 12px;">
+                    <table role="presentation" width="520" cellpadding="0" cellspacing="0"
+                        style="max-width:520px;width:100%;background:#ffffff;border-radius:14px;padding:28px;border:1px solid #bbf7d0;box-shadow:0 20px 25px -5px rgba(0,0,0,0.1), 0 10px 10px -5px rgba(0,0,0,0.04);">
+                        <tr>
+                            <td style="padding:0 12px;">
+                                <h1
+                                    style="font-size:20px;margin:0 0 10px;background:linear-gradient(to right, #16a34a, #059669);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-weight:700;text-align:center;">
+                                    Appointment Reminder - SafeSpace</h1>
+                                
+                                <p>Dear {{ student_name }},</p>
+                                
+                                <p>This is a friendly reminder about your upcoming appointment tomorrow.</p>
+
+                                <!-- Appointment Details -->
+                                <div style="background:linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);border-left:4px solid #10b981;border-radius:12px;padding:18px;margin:18px 0;">
+                                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                                        <tr>
+                                            <td style="padding:8px 0;border-bottom:1px solid #bbf7d0;">
+                                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                                                    <tr>
+                                                        <td style="font-weight:600;color:#065f46;min-width:120px;">📅 Date:</td>
+                                                        <td style="color:#374151;">{{ appointment_date }}</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="padding:8px 0;border-bottom:1px solid #bbf7d0;">
+                                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                                                    <tr>
+                                                        <td style="font-weight:600;color:#065f46;min-width:120px;">🕐 Time:</td>
+                                                        <td style="color:#374151;">{{ appointment_time }}</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td style="padding:8px 0;">
+                                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                                                    <tr>
+                                                        <td style="font-weight:600;color:#065f46;min-width:120px;">💬 Session Type:</td>
+                                                        <td style="color:#374151;">{{ session_type }}</td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+
+                                <p>Please remember to arrive 10 minutes early and bring your student ID.</p>
+                                
+                                <p>If you need to cancel or reschedule, please contact us as soon as possible.</p>
+
+                                <div style="text-align:center;color:#6B7280;font-size:13px;margin-top:18px;padding-top:18px;border-top:1px solid #e5e7eb;">
+                                    Best regards,<br />
+                                    <strong>SafeSpace Team</strong><br />
+                                    CTU Main Campus - Guidance Office (Evening Program)
+                                    <p style="font-size:12px;color:#9CA3AF;margin-top:10px;">This is an automated message. Please do not reply to this email.</p>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </body>
+
+</html>
